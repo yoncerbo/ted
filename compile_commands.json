@@ -1,0 +1,23 @@
+[
+  {
+    "arguments": [
+      "/home/m/.nix-profile/bin/gcc",
+      "-c",
+      "-std=c99",
+      "-Wall",
+      "-Wextra",
+      "-I",
+      "./src/headers",
+      "-I",
+      "./src",
+      "-O0",
+      "-g3",
+      "-o",
+      "out/dev",
+      "src/main.c"
+    ],
+    "directory": "/s/ted",
+    "file": "/s/ted/src/main.c",
+    "output": "/s/ted/out/dev"
+  }
+]
